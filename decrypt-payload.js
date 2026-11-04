@@ -23,8 +23,8 @@ const main = async () => {
 	);
 
 	const decryptedPayload = {
-		gameId: decrypted.halloweenState.id,
-		selectedPositions: decrypted?.halloweenState?.halloweenPositions
+		gameId: decrypted.id,
+		selectedPositions: decrypted.coinCatcherPositions
 			.flat()
 			.map((item) => ({
 				id: item.id,
