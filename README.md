@@ -1,4 +1,4 @@
-# BE HALLOWEEN: Test start, end game API
+# BE NOEL: Test start, end game API
 
 1. Chạy lệnh `node generate-keypairs.js`
 
