@@ -1,4 +1,4 @@
-# BE HALLOWEEN: Test start, end game API
+# BE COIN_CATCHER: Test start, end game API
 
 1. Chạy lệnh `node generate-keypairs.js`
 
@@ -37,7 +37,7 @@
 
 9. Copy hết nội dung trong file `signed_result.json`
 Ví dụ:
-```
+```json
 {"payload":{"gameId":10,"selectedPositions":[{"id":1,"score":0,"symbolType":"BOMB","isSelected":false},{"id":2,"score":0,"symbolType":"BOMB","isSelected":false},{"id":3,"score":0,"symbolType":"BOMB","isSelected":false},{"id":4,"score":0,"symbolType":"BOMB","isSelected":false},{"id":5,"score":0,"symbolType":"BOMB","isSelected":false},{"id":6,"score":0,"symbolType":"BOMB","isSelected":false},{"id":7,"score":0,"symbolType":"BOMB","isSelected":false},{"id":8,"score":0,"symbolType":"BOMB","isSelected":false},{"id":9,"score":14.7,"symbolType":"COIN","isSelected":true},{"id":10,"score":2.8,"symbolType":"COIN","isSelected":false},{"id":11,"score":1.3,"symbolType":"COIN","isSelected":false},{"id":12,"score":3.3,"symbolType":"COIN","isSelected":false},{"id":13,"score":2.4,"symbolType":"COIN","isSelected":false},{"id":14,"score":2.4,"symbolType":"COIN","isSelected":false},{"id":15,"score":1,"symbolType":"COIN","isSelected":false},{"id":16,"score":1,"symbolType":"COIN","isSelected":false},{"id":17,"score":1.1,"symbolType":"COIN","isSelected":false},{"id":18,"score":1,"symbolType":"COIN","isSelected":false},{"id":19,"score":1,"symbolType":"COIN","isSelected":false},{"id":20,"score":1,"symbolType":"COIN","isSelected":false},{"id":21,"score":1,"symbolType":"COIN","isSelected":false},{"id":22,"score":1,"symbolType":"COIN","isSelected":false},{"id":23,"score":1,"symbolType":"COIN","isSelected":false},{"id":24,"score":1,"symbolType":"COIN","isSelected":false},{"id":25,"score":1,"symbolType":"COIN","isSelected":false}]},"signature":"EcAnqLqV3RuYY3K5h+d1GAZhUxTUvnFpesrcRepvT9YK8zjUZ2t4w/5v+k1WbR9N4LQfyI4iCpeGJ/YxExCpjImM2lvwIkJc6dHqt3JYGjOEIVc4EuSyXuASMzSftBwEWU2gLGpdJ17GNPvR80lGljp0YvCVoQpbqB0000SjSwJmWLW1dFtGcR2cPGqffu8eEfQDZnLuHVxp7LD+KNE8+1Aisrt256L6krkcRSvw9a7zwkAqbXsq0kjPtxqTBTtLXCL0gYzMG74ok9vOv7XpVLWXrchjfFxmVZ66HUYti+iwpKWyG43/Hf7kOvC8PWX5pYkPCcdxUWEQ7ZBdBCy2NA=="}
 ```
 
