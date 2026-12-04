@@ -37,8 +37,8 @@
 
 9. Copy hết nội dung trong file `signed_result.json`
 Ví dụ:
-```
-{"payload":{"gameId":10,"selectedPositions":[{"id":1,"score":0,"symbolType":"BOMB","isSelected":false},{"id":2,"score":0,"symbolType":"BOMB","isSelected":false},{"id":3,"score":0,"symbolType":"BOMB","isSelected":false},{"id":4,"score":0,"symbolType":"BOMB","isSelected":false},{"id":5,"score":0,"symbolType":"BOMB","isSelected":false},{"id":6,"score":0,"symbolType":"BOMB","isSelected":false},{"id":7,"score":0,"symbolType":"BOMB","isSelected":false},{"id":8,"score":0,"symbolType":"BOMB","isSelected":false},{"id":9,"score":14.7,"symbolType":"COIN","isSelected":true},{"id":10,"score":2.8,"symbolType":"COIN","isSelected":false},{"id":11,"score":1.3,"symbolType":"COIN","isSelected":false},{"id":12,"score":3.3,"symbolType":"COIN","isSelected":false},{"id":13,"score":2.4,"symbolType":"COIN","isSelected":false},{"id":14,"score":2.4,"symbolType":"COIN","isSelected":false},{"id":15,"score":1,"symbolType":"COIN","isSelected":false},{"id":16,"score":1,"symbolType":"COIN","isSelected":false},{"id":17,"score":1.1,"symbolType":"COIN","isSelected":false},{"id":18,"score":1,"symbolType":"COIN","isSelected":false},{"id":19,"score":1,"symbolType":"COIN","isSelected":false},{"id":20,"score":1,"symbolType":"COIN","isSelected":false},{"id":21,"score":1,"symbolType":"COIN","isSelected":false},{"id":22,"score":1,"symbolType":"COIN","isSelected":false},{"id":23,"score":1,"symbolType":"COIN","isSelected":false},{"id":24,"score":1,"symbolType":"COIN","isSelected":false},{"id":25,"score":1,"symbolType":"COIN","isSelected":false}]},"signature":"EcAnqLqV3RuYY3K5h+d1GAZhUxTUvnFpesrcRepvT9YK8zjUZ2t4w/5v+k1WbR9N4LQfyI4iCpeGJ/YxExCpjImM2lvwIkJc6dHqt3JYGjOEIVc4EuSyXuASMzSftBwEWU2gLGpdJ17GNPvR80lGljp0YvCVoQpbqB0000SjSwJmWLW1dFtGcR2cPGqffu8eEfQDZnLuHVxp7LD+KNE8+1Aisrt256L6krkcRSvw9a7zwkAqbXsq0kjPtxqTBTtLXCL0gYzMG74ok9vOv7XpVLWXrchjfFxmVZ66HUYti+iwpKWyG43/Hf7kOvC8PWX5pYkPCcdxUWEQ7ZBdBCy2NA=="}
+```json
+{"payload":{"gameId":5,"selectedPositions":[{"id":1,"score":0,"symbolType":"SNOW_GLOBE","isSelected":false},{"id":2,"score":0,"symbolType":"SNOW_GLOBE","isSelected":false},{"id":3,"score":0,"symbolType":"CHRISTMAS_TREE","isSelected":false},{"id":4,"score":0,"symbolType":"CHRISTMAS_TREE","isSelected":false},{"id":5,"score":0,"symbolType":"FIREPLACE","isSelected":false},{"id":6,"score":0,"symbolType":"FIREPLACE","isSelected":false},{"id":7,"score":0,"symbolType":"CHRISTMAS_TREE","isSelected":false},{"id":8,"score":0,"symbolType":"FIREPLACE","isSelected":false},{"id":9,"score":0,"symbolType":"SNOW_GLOBE","isSelected":false},{"id":10,"score":0,"symbolType":"SNOWMAN","isSelected":false},{"id":11,"score":0,"symbolType":"FIREPLACE","isSelected":false},{"id":12,"score":0,"symbolType":"FIREPLACE","isSelected":false},{"id":13,"score":0,"symbolType":"SNOW_GLOBE","isSelected":false},{"id":14,"score":0,"symbolType":"CHRISTMAS_TREE","isSelected":false},{"id":15,"score":0,"symbolType":"CHRISTMAS_TREE","isSelected":false},{"id":16,"score":0,"symbolType":"SNOWMAN","isSelected":false},{"id":17,"score":0,"symbolType":"SNOW_GLOBE","isSelected":false},{"id":18,"score":0,"symbolType":"SNOWMAN","isSelected":false},{"id":19,"score":11.5,"symbolType":"ORNAMENT","isSelected":false},{"id":20,"score":2.2,"symbolType":"ORNAMENT","isSelected":false},{"id":21,"score":2.3,"symbolType":"CANDY_CANE","isSelected":true},{"id":22,"score":1,"symbolType":"BELL","isSelected":false},{"id":23,"score":0.1,"symbolType":"ORNAMENT","isSelected":false},{"id":24,"score":0.2,"symbolType":"BELL","isSelected":false},{"id":25,"score":0.1,"symbolType":"CANDY_CANE","isSelected":false},{"id":26,"score":0.1,"symbolType":"CANDY_CANE","isSelected":false},{"id":27,"score":0.1,"symbolType":"GIFT_BOX","isSelected":false},{"id":28,"score":0.1,"symbolType":"ORNAMENT","isSelected":false},{"id":29,"score":0.1,"symbolType":"ORNAMENT","isSelected":false},{"id":30,"score":0.2,"symbolType":"GIFT_BOX","isSelected":false}]},"signature":"lCoouSeP7yaR5E4MDMHbI84xHhfOhSWfctGUij3jpoeAP/YaJl5GTn3l0EHf8ANrmRd5jBdVxYAEITM/Lcby3NMyqYz2ky0eeW9VTKkve8UyBLSOBAs8ixaOywyyWRl1Yv0F+s0KWxcJClVqhfDLXmFINYbmxolUzPHEsHesLhE4/wxiFMQepPR4qZgQzPo/2Dn06fRuflCWcC743e+ltRL6VxjWdHw0HMdzHOoOCynaFxz5EUwi2iUL4g7lwaawoiKmH2B1Bld113tttXeobV2EqJ/TAhZOKqzl5R7q9e7+63s+l0EMr3ZpkEpFQhnFnB04SvDfTgrq1e31LUYHZQ=="}
 ```
 
 10. Mở Swagger, call api end với request body là nội dung vừa copy ở bước 9.
@@ -51,10 +51,10 @@ Ví dụ:
     "success": true,
     "message": "Kết thúc trò chơi thành công.",
     "data": {
-      "finalScore": 7.5,
+      "finalScore": 2.3,
       "result": "WIN"
     }
   },
-  "timestamp": "2026-11-04T11:50:33.519Z"
+  "timestamp": "2026-12-04T04:56:52.840Z"
 }
 ```
